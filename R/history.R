@@ -24,10 +24,14 @@ get_discharge_history <- function(staid) {
 
   if (nrow(dat) == 0) return(NULL)
 
+  # Column names vary (e.g., X_00060_00003 vs X_.Provisional._00060_00003)
+  # Find the first value column matching the 00060_00003 pattern (not _cd)
+  val_col <- grep("00060_00003$", names(dat), value = TRUE)[1]
+  if (is.na(val_col)) return(NULL)
+
   tibble::tibble(
     date = dat$Date,
-    val = as.numeric(dat$X_00060_00003),
-    qualcode = dat$X_00060_00003_cd
+    val = as.numeric(dat[[val_col]])
   )
 }
 
