@@ -1,10 +1,10 @@
-#' Fetch 31-year daily discharge history for one station
+#' Fetch daily discharge history for one station from 1991 onward
 #'
 #' @param staid Station ID (e.g., "USGS-01234567")
-#' @return tibble with columns date, val, qualcode; or NULL on error/empty
+#' @return tibble with columns date, val; or NULL on error/empty
 get_discharge_history <- function(staid) {
   end_date <- lubridate::as_date(Sys.time()) - 1
-  start_date <- end_date - lubridate::years(31)
+  start_date <- as.Date("1991-01-01")
 
   # Strip "USGS-" prefix for readNWISdv
   site_no <- sub("^USGS-", "", staid)
