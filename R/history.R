@@ -6,12 +6,16 @@ get_discharge_history <- function(staid) {
   end_date <- lubridate::as_date(Sys.time()) - 1
   start_date <- end_date - lubridate::years(31)
 
+  # Strip "USGS-" prefix for readNWISdv
+  site_no <- sub("^USGS-", "", staid)
+
   dat <- tryCatch({
-    dataRetrieval::read_waterdata_daily(
-      monitoring_location_id = staid,
-      parameter_code = "00060",
-      statistic_id = "00003",
-      time = c(as.character(start_date), as.character(end_date))
+    dataRetrieval::readNWISdv(
+      siteNumbers = site_no,
+      parameterCd = "00060",
+      statCd = "00003",
+      startDate = as.character(start_date),
+      endDate = as.character(end_date)
     )
   }, error = function(e) {
     message(glue::glue("  Error fetching {staid}: {e$message}"))
@@ -21,9 +25,9 @@ get_discharge_history <- function(staid) {
   if (nrow(dat) == 0) return(NULL)
 
   tibble::tibble(
-    date = dat$time,
-    val = as.numeric(dat$value),
-    qualcode = dat$approval_status
+    date = dat$Date,
+    val = as.numeric(dat$X_00060_00003),
+    qualcode = dat$X_00060_00003_cd
   )
 }
 
