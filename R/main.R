@@ -44,7 +44,7 @@ if (mode == "init") {
         STAID, current_value,
         ~ compute_percentile(.x, .y, data_dir)
       ),
-      time = "today",
+      time = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
       fillColor = percentile_to_color(percentile)
     ) |>
     dplyr::mutate(value = percentile) |>
