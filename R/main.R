@@ -38,25 +38,43 @@ if (mode == "init") {
   stations <- get_active_stations(states)
 
   message(glue("Computing percentiles for {nrow(stations)} stations..."))
+
+  # Read the reference time from the ML pipeline
+  time_file <- "/data/ssd2/streamflow-ml-data-operational/operational-current-percentiles/time.txt"
+  ref_time <- tryCatch({
+    raw <- trimws(readLines(time_file, n = 1))
+    format(as.Date(raw, format = "%m-%d-%Y"), "%Y-%m-%d")
+  }, error = function(e) {
+    message(glue("Warning: could not read {time_file}, using yesterday's date"))
+    as.character(Sys.Date() - 1)
+  })
+
   result <- stations |>
     dplyr::mutate(
       percentile = purrr::map2_dbl(
         STAID, current_value,
         ~ compute_percentile(.x, .y, data_dir)
       ),
-      time = format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
-      fillColor = percentile_to_color(percentile)
-    ) |>
-    dplyr::mutate(value = percentile) |>
-    dplyr::select(STAID, STANAME, time, value, fillColor)
+      fillColor = percentile_to_color(percentile),
+      value = percentile
+    )
 
   valid <- sum(!is.na(result$fillColor))
   message(glue("Computed percentiles for {valid} of {nrow(result)} stations."))
 
-  # Write GeoJSON output
+  # File 1: aligned to ML pipeline time step
   out_path <- file.path(data_dir, "usgs_current_percentiles.geojson")
   result |>
+    dplyr::mutate(time = ref_time) |>
+    dplyr::select(STAID, STANAME, time, value, fillColor) |>
     sf::st_write(out_path, delete_dsn = TRUE, quiet = TRUE)
+  message(glue("Output written to {out_path} (time: {ref_time})"))
 
-  message(glue("Output written to {out_path}"))
+  # File 2: realtime with today's date
+  realtime_path <- file.path(data_dir, "usgs_current_realtime_percentiles.geojson")
+  result |>
+    dplyr::mutate(time = as.character(Sys.Date())) |>
+    dplyr::select(STAID, STANAME, time, value, fillColor) |>
+    sf::st_write(realtime_path, delete_dsn = TRUE, quiet = TRUE)
+  message(glue("Output written to {realtime_path} (time: {Sys.Date()})"))
 }
