@@ -43,16 +43,19 @@ if (mode == "init") {
       percentile = purrr::map2_dbl(
         STAID, current_value,
         ~ compute_percentile(.x, .y, data_dir)
-      )
-    )
+      ),
+      time = "today",
+      fillColor = percentile_to_color(percentile)
+    ) |>
+    dplyr::rename(value = current_value) |>
+    dplyr::select(STAID, STANAME, time, value, fillColor)
 
-  valid <- sum(!is.na(result$percentile))
+  valid <- sum(!is.na(result$fillColor))
   message(glue("Computed percentiles for {valid} of {nrow(result)} stations."))
 
   # Write GeoJSON output
   out_path <- file.path(data_dir, "current_percentiles.geojson")
   result |>
-    sf::st_transform(4326) |>
     sf::st_write(out_path, delete_dsn = TRUE, quiet = TRUE)
 
   message(glue("Output written to {out_path}"))
