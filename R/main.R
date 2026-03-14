@@ -54,7 +54,7 @@ if (mode == "init") {
   message(glue("Computed percentiles for {valid} of {nrow(result)} stations."))
 
   # Write GeoJSON output
-  out_path <- file.path(data_dir, "current_percentiles.geojson")
+  out_path <- file.path(data_dir, "usgs_current_percentiles.geojson")
   result |>
     sf::st_write(out_path, delete_dsn = TRUE, quiet = TRUE)
 
