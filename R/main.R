@@ -40,12 +40,12 @@ if (mode == "init") {
   message(glue("Computing percentiles for {nrow(stations)} stations..."))
 
   # Read the reference time from the ML pipeline
-  time_file <- "/data/ssd2/streamflow-ml-data-operational/operational-current-percentiles/time.txt"
+  time_url <- "https://data.climate.umt.edu/share/current_flow_percentile_time.txt"
   ref_time <- tryCatch({
-    raw <- trimws(readLines(time_file, n = 1))
+    raw <- trimws(readLines(time_url, n = 1))
     format(as.Date(raw, format = "%m-%d-%Y"), "%Y-%m-%d")
   }, error = function(e) {
-    message(glue("Warning: could not read {time_file}, using yesterday's date"))
+    message(glue("Warning: could not read {time_url}, using yesterday's date"))
     as.character(Sys.Date() - 1)
   })
 

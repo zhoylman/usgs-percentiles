@@ -8,6 +8,5 @@ mkdir -p "$DATA_DIR/history"
 
 docker run --rm \
   -v "$DATA_DIR:/data" \
-  -v /data/ssd2/streamflow-ml-data-operational/operational-current-percentiles/time.txt:/data/ssd2/streamflow-ml-data-operational/operational-current-percentiles/time.txt:ro \
   "$IMAGE_NAME" \
   "${1:-update}"
