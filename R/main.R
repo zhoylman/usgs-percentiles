@@ -47,7 +47,7 @@ if (mode == "init") {
       time = "today",
       fillColor = percentile_to_color(percentile)
     ) |>
-    dplyr::rename(value = current_value) |>
+    dplyr::mutate(value = percentile) |>
     dplyr::select(STAID, STANAME, time, value, fillColor)
 
   valid <- sum(!is.na(result$fillColor))
