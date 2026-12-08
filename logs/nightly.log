@@ -1,0 +1,1364 @@
+[2026-08-07 02:02:15] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8712 stations...
+Computed percentiles for 8712 of 8712 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-05)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-07)
+[2026-08-07 02:02:43] update OK
+[2026-08-07 02:02:45] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-07 02:02:45] === usgs-percentiles nightly update done ===
+[2026-08-08 02:02:09] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-06)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-08)
+[2026-08-08 02:02:37] update OK
+[2026-08-08 02:02:40] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-08 02:02:40] === usgs-percentiles nightly update done ===
+[2026-08-09 02:03:47] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-07)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-09)
+[2026-08-09 02:04:14] update OK
+[2026-08-09 02:04:17] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-09 02:04:17] === usgs-percentiles nightly update done ===
+[2026-08-10 02:01:23] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-08)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-10)
+[2026-08-10 02:01:51] update OK
+[2026-08-10 02:01:53] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-10 02:01:53] === usgs-percentiles nightly update done ===
+[2026-08-11 02:02:46] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-09)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-11)
+[2026-08-11 02:03:14] update OK
+[2026-08-11 02:03:21] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-11 02:03:21] === usgs-percentiles nightly update done ===
+[2026-08-12 02:03:06] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-10)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-12)
+[2026-08-12 02:03:34] update OK
+[2026-08-12 02:03:36] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-12 02:03:36] === usgs-percentiles nightly update done ===
+[2026-08-13 02:02:27] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-11)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-13)
+[2026-08-13 02:02:54] update OK
+[2026-08-13 02:02:57] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-13 02:02:57] === usgs-percentiles nightly update done ===
+[2026-08-14 02:01:54] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-12)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-14)
+[2026-08-14 02:02:21] update OK
+[2026-08-14 02:02:24] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-14 02:02:24] === usgs-percentiles nightly update done ===
+[2026-08-15 02:01:19] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-13)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-15)
+[2026-08-15 02:01:46] update OK
+[2026-08-15 02:01:49] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-15 02:01:49] === usgs-percentiles nightly update done ===
+[2026-08-16 02:00:43] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-14)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-16)
+[2026-08-16 02:01:11] update OK
+[2026-08-16 02:01:13] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-16 02:01:13] === usgs-percentiles nightly update done ===
+[2026-08-17 02:01:06] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-15)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-17)
+[2026-08-17 02:01:34] update OK
+[2026-08-17 02:01:35] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-17 02:01:35] === usgs-percentiles nightly update done ===
+[2026-08-18 02:02:32] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-16)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-18)
+[2026-08-18 02:02:59] update OK
+[2026-08-18 02:03:02] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-18 02:03:02] === usgs-percentiles nightly update done ===
+[2026-08-19 02:02:36] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-17)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-19)
+[2026-08-19 02:03:03] update OK
+[2026-08-19 02:03:06] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-19 02:03:06] === usgs-percentiles nightly update done ===
+[2026-08-20 02:03:26] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-18)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-20)
+[2026-08-20 02:03:53] update OK
+[2026-08-20 02:03:57] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-20 02:03:57] === usgs-percentiles nightly update done ===
+[2026-08-21 02:02:50] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-19)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-21)
+[2026-08-21 02:03:18] update OK
+[2026-08-21 02:03:20] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-21 02:03:20] === usgs-percentiles nightly update done ===
+[2026-08-22 02:03:07] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-20)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-22)
+[2026-08-22 02:03:35] update OK
+[2026-08-22 02:03:38] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-22 02:03:38] === usgs-percentiles nightly update done ===
+[2026-08-23 02:01:16] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-21)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-23)
+[2026-08-23 02:01:44] update OK
+[2026-08-23 02:01:45] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-23 02:01:45] === usgs-percentiles nightly update done ===
+[2026-08-24 02:01:44] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-22)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-24)
+[2026-08-24 02:02:12] update OK
+[2026-08-24 02:02:15] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-24 02:02:15] === usgs-percentiles nightly update done ===
+[2026-08-25 02:01:27] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-23)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-25)
+[2026-08-25 02:01:54] update OK
+[2026-08-25 02:01:57] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-25 02:01:57] === usgs-percentiles nightly update done ===
+[2026-08-26 02:02:08] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-24)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-26)
+[2026-08-26 02:02:36] update OK
+[2026-08-26 02:02:38] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-26 02:02:38] === usgs-percentiles nightly update done ===
+[2026-08-27 02:03:19] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8708 stations...
+Computed percentiles for 8708 of 8708 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-25)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-27)
+[2026-08-27 02:03:47] update OK
+[2026-08-27 02:03:50] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-27 02:03:50] === usgs-percentiles nightly update done ===
+[2026-08-28 02:02:14] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-26)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-28)
+[2026-08-28 02:02:42] update OK
+[2026-08-28 02:02:45] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-28 02:02:45] === usgs-percentiles nightly update done ===
+[2026-08-29 02:03:00] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-27)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-29)
+[2026-08-29 02:03:28] update OK
+[2026-08-29 02:03:31] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-29 02:03:31] === usgs-percentiles nightly update done ===
+[2026-08-30 02:02:46] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-27)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-30)
+[2026-08-30 02:03:13] update OK
+[2026-08-30 02:03:19] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-30 02:03:19] === usgs-percentiles nightly update done ===
+[2026-08-31 02:02:19] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-29)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-08-31)
+[2026-08-31 02:02:47] update OK
+[2026-08-31 02:02:50] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-08-31 02:02:50] === usgs-percentiles nightly update done ===
+[2026-09-01 02:02:29] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-30)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-01)
+[2026-09-01 02:02:56] update OK
+[2026-09-01 02:03:00] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-01 02:03:00] === usgs-percentiles nightly update done ===
+[2026-09-02 02:03:27] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-08-31)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-02)
+[2026-09-02 02:03:54] update OK
+[2026-09-02 02:04:00] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-02 02:04:00] === usgs-percentiles nightly update done ===
+[2026-09-03 02:03:15] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8711 stations...
+Computed percentiles for 8711 of 8711 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-01)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-03)
+[2026-09-03 02:03:42] update OK
+[2026-09-03 02:03:46] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-03 02:03:46] === usgs-percentiles nightly update done ===
+[2026-09-04 02:02:42] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8711 stations...
+Computed percentiles for 8711 of 8711 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-02)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-04)
+[2026-09-04 02:03:09] update OK
+[2026-09-04 02:03:15] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-04 02:03:15] === usgs-percentiles nightly update done ===
+[2026-09-05 02:01:15] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8711 stations...
+Computed percentiles for 8711 of 8711 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-03)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-05)
+[2026-09-05 02:01:43] update OK
+[2026-09-05 02:01:45] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-05 02:01:45] === usgs-percentiles nightly update done ===
+[2026-09-06 02:03:28] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8710 stations...
+Computed percentiles for 8710 of 8710 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-04)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-06)
+[2026-09-06 02:03:55] update OK
+[2026-09-06 02:03:59] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-06 02:03:59] === usgs-percentiles nightly update done ===
+[2026-09-07 02:02:47] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-05)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-07)
+[2026-09-07 02:03:15] update OK
+[2026-09-07 02:03:17] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-07 02:03:17] === usgs-percentiles nightly update done ===
+[2026-09-08 02:02:07] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8709 stations...
+Computed percentiles for 8709 of 8709 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-06)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-08)
+[2026-09-08 02:02:35] update OK
+[2026-09-08 02:02:38] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-08 02:02:38] === usgs-percentiles nightly update done ===
+[2026-09-09 02:01:53] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8705 stations...
+Computed percentiles for 8705 of 8705 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-07)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-09)
+[2026-09-09 02:02:21] update OK
+[2026-09-09 02:02:25] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-09 02:02:25] === usgs-percentiles nightly update done ===
+[2026-09-10 02:02:28] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8706 stations...
+Computed percentiles for 8706 of 8706 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-08)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-10)
+[2026-09-10 02:02:56] update OK
+[2026-09-10 02:02:59] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-10 02:02:59] === usgs-percentiles nightly update done ===
+[2026-09-11 02:04:53] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8704 stations...
+Computed percentiles for 8704 of 8704 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-09)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-11)
+[2026-09-11 02:05:20] update OK
+[2026-09-11 02:05:25] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-11 02:05:25] === usgs-percentiles nightly update done ===
+[2026-09-12 02:02:42] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8704 stations...
+Computed percentiles for 8704 of 8704 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-10)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-12)
+[2026-09-12 02:03:09] update OK
+[2026-09-12 02:03:13] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-12 02:03:13] === usgs-percentiles nightly update done ===
+[2026-09-13 02:04:09] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8703 stations...
+Computed percentiles for 8703 of 8703 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-11)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-13)
+[2026-09-13 02:04:36] update OK
+[2026-09-13 02:04:42] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-13 02:04:42] === usgs-percentiles nightly update done ===
+[2026-09-14 02:03:13] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8703 stations...
+Computed percentiles for 8703 of 8703 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-12)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-14)
+[2026-09-14 02:03:41] update OK
+[2026-09-14 02:03:45] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-14 02:03:45] === usgs-percentiles nightly update done ===
+[2026-09-15 02:04:22] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8705 stations...
+Computed percentiles for 8705 of 8705 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-13)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-15)
+[2026-09-15 02:04:49] update OK
+[2026-09-15 02:04:58] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-15 02:04:58] === usgs-percentiles nightly update done ===
+[2026-09-16 02:01:19] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8706 stations...
+Computed percentiles for 8706 of 8706 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-14)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-16)
+[2026-09-16 02:01:47] update OK
+[2026-09-16 02:01:49] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-16 02:01:49] === usgs-percentiles nightly update done ===
+[2026-09-17 02:03:52] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8703 stations...
+Computed percentiles for 8703 of 8703 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-15)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-17)
+[2026-09-17 02:04:19] update OK
+[2026-09-17 02:04:23] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-17 02:04:23] === usgs-percentiles nightly update done ===
+[2026-09-18 02:01:10] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8702 stations...
+Computed percentiles for 8702 of 8702 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-16)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-18)
+[2026-09-18 02:01:38] update OK
+[2026-09-18 02:01:40] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-18 02:01:40] === usgs-percentiles nightly update done ===
+[2026-09-19 02:02:16] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8701 stations...
+Computed percentiles for 8701 of 8701 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-17)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-19)
+[2026-09-19 02:02:43] update OK
+[2026-09-19 02:02:48] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-19 02:02:48] === usgs-percentiles nightly update done ===
+[2026-09-20 02:03:47] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8700 stations...
+Computed percentiles for 8700 of 8700 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-18)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-20)
+[2026-09-20 02:04:14] update OK
+[2026-09-20 02:04:19] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-20 02:04:19] === usgs-percentiles nightly update done ===
+[2026-09-21 02:02:08] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8700 stations...
+Computed percentiles for 8700 of 8700 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-18)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-21)
+[2026-09-21 02:02:36] update OK
+[2026-09-21 02:02:37] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-21 02:02:37] === usgs-percentiles nightly update done ===
+[2026-09-22 02:02:02] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8699 stations...
+Computed percentiles for 8699 of 8699 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-20)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-22)
+[2026-09-22 02:02:29] update OK
+[2026-09-22 02:02:32] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-22 02:02:32] === usgs-percentiles nightly update done ===
+[2026-09-23 02:03:05] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8697 stations...
+Computed percentiles for 8697 of 8697 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-21)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-23)
+[2026-09-23 02:03:33] update OK
+[2026-09-23 02:03:42] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-23 02:03:42] === usgs-percentiles nightly update done ===
+[2026-09-24 02:02:07] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8697 stations...
+Computed percentiles for 8697 of 8697 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-22)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-24)
+[2026-09-24 02:02:34] update OK
+[2026-09-24 02:02:37] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-24 02:02:37] === usgs-percentiles nightly update done ===
+[2026-09-25 02:02:55] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8700 stations...
+Computed percentiles for 8700 of 8700 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-23)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-25)
+[2026-09-25 02:03:22] update OK
+[2026-09-25 02:03:24] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-25 02:03:24] === usgs-percentiles nightly update done ===
+[2026-09-26 02:02:58] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8700 stations...
+Computed percentiles for 8700 of 8700 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-24)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-26)
+[2026-09-26 02:03:25] update OK
+[2026-09-26 02:03:29] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-26 02:03:29] === usgs-percentiles nightly update done ===
+[2026-09-27 02:02:41] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8700 stations...
+Computed percentiles for 8700 of 8700 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-25)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-27)
+[2026-09-27 02:03:08] update OK
+[2026-09-27 02:03:11] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-27 02:03:11] === usgs-percentiles nightly update done ===
+[2026-09-28 02:02:18] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8701 stations...
+Computed percentiles for 8701 of 8701 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-26)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-28)
+[2026-09-28 02:02:54] update OK
+[2026-09-28 02:02:56] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-28 02:02:56] === usgs-percentiles nightly update done ===
+[2026-09-29 02:02:22] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8701 stations...
+Computed percentiles for 8701 of 8701 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-27)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-29)
+[2026-09-29 02:02:49] update OK
+[2026-09-29 02:02:50] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-29 02:02:50] === usgs-percentiles nightly update done ===
+[2026-09-30 02:00:50] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8703 stations...
+Computed percentiles for 8703 of 8703 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-28)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-09-30)
+[2026-09-30 02:01:17] update OK
+[2026-09-30 02:01:19] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-09-30 02:01:19] === usgs-percentiles nightly update done ===
+[2026-10-01 02:05:52] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8705 stations...
+Computed percentiles for 8705 of 8705 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-29)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-01)
+[2026-10-01 02:06:19] update OK
+[2026-10-01 02:06:24] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-01 02:06:24] === usgs-percentiles nightly update done ===
+[2026-10-02 02:06:52] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8702 stations...
+Computed percentiles for 8702 of 8702 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-09-30)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-02)
+[2026-10-02 02:07:19] update OK
+[2026-10-02 02:07:26] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-02 02:07:26] === usgs-percentiles nightly update done ===
+[2026-10-03 02:03:34] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8702 stations...
+Computed percentiles for 8702 of 8702 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-01)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-03)
+[2026-10-03 02:04:01] update OK
+[2026-10-03 02:04:05] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-03 02:04:05] === usgs-percentiles nightly update done ===
+[2026-10-04 02:02:19] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8702 stations...
+Computed percentiles for 8702 of 8702 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-02)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-04)
+[2026-10-04 02:02:46] update OK
+[2026-10-04 02:02:49] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-04 02:02:49] === usgs-percentiles nightly update done ===
+[2026-10-05 02:03:40] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8702 stations...
+Computed percentiles for 8702 of 8702 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-03)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-05)
+[2026-10-05 02:04:07] update OK
+[2026-10-05 02:04:15] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-05 02:04:15] === usgs-percentiles nightly update done ===
+[2026-10-06 02:02:13] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8702 stations...
+Computed percentiles for 8702 of 8702 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-04)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-06)
+[2026-10-06 02:02:40] update OK
+[2026-10-06 02:02:41] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-06 02:02:41] === usgs-percentiles nightly update done ===
+[2026-10-07 02:02:34] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8699 stations...
+Computed percentiles for 8699 of 8699 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-05)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-07)
+[2026-10-07 02:03:02] update OK
+[2026-10-07 02:03:04] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-07 02:03:04] === usgs-percentiles nightly update done ===
+[2026-10-08 02:06:34] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8699 stations...
+Computed percentiles for 8699 of 8699 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-06)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-08)
+[2026-10-08 02:07:14] update OK
+[2026-10-08 02:07:18] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-08 02:07:18] === usgs-percentiles nightly update done ===
+[2026-10-09 02:04:05] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8698 stations...
+Computed percentiles for 8698 of 8698 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-07)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-09)
+[2026-10-09 02:04:36] update OK
+[2026-10-09 02:04:40] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-09 02:04:40] === usgs-percentiles nightly update done ===
+[2026-10-10 02:01:40] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8698 stations...
+Computed percentiles for 8698 of 8698 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-08)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-10)
+[2026-10-10 02:02:08] update OK
+[2026-10-10 02:02:10] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-10 02:02:10] === usgs-percentiles nightly update done ===
+[2026-10-10 23:33:46] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8698 stations...
+Computed percentiles for 8698 of 8698 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-08)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-11)
+[2026-10-10 23:34:26] update OK
+[2026-10-10 23:34:32] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-10 23:34:32] === usgs-percentiles nightly update done ===
+[2026-10-12 02:03:48] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8698 stations...
+Computed percentiles for 8698 of 8698 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-10)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-12)
+[2026-10-12 02:04:15] update OK
+[2026-10-12 02:04:19] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-12 02:04:19] === usgs-percentiles nightly update done ===
+[2026-10-13 02:06:12] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8697 stations...
+Computed percentiles for 8697 of 8697 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-11)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-13)
+[2026-10-13 02:06:39] update OK
+[2026-10-13 02:06:45] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-13 02:06:45] === usgs-percentiles nightly update done ===
+[2026-10-14 02:06:31] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8697 stations...
+Computed percentiles for 8697 of 8697 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-12)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-14)
+[2026-10-14 02:06:58] update OK
+[2026-10-14 02:07:04] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-14 02:07:04] === usgs-percentiles nightly update done ===
+[2026-10-15 02:06:09] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8696 stations...
+Computed percentiles for 8696 of 8696 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-13)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-15)
+[2026-10-15 02:06:37] update OK
+[2026-10-15 02:06:43] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-15 02:06:43] === usgs-percentiles nightly update done ===
+[2026-10-16 02:04:55] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8696 stations...
+Computed percentiles for 8696 of 8696 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-14)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-16)
+[2026-10-16 02:05:23] update OK
+[2026-10-16 02:05:28] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-16 02:05:28] === usgs-percentiles nightly update done ===
+[2026-10-17 02:05:33] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8694 stations...
+Computed percentiles for 8694 of 8694 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-15)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-17)
+[2026-10-17 02:06:01] update OK
+[2026-10-17 02:06:09] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-17 02:06:09] === usgs-percentiles nightly update done ===
+[2026-10-18 02:17:26] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8694 stations...
+Computed percentiles for 8694 of 8694 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-16)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-18)
+[2026-10-18 02:18:26] update OK
+[2026-10-18 02:18:29] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-18 02:18:29] === usgs-percentiles nightly update done ===
+[2026-10-19 02:18:36] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8694 stations...
+Computed percentiles for 8694 of 8694 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-17)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-19)
+[2026-10-19 02:19:20] update OK
+[2026-10-19 02:19:22] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-19 02:19:22] === usgs-percentiles nightly update done ===
+[2026-10-20 02:04:47] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8694 stations...
+Computed percentiles for 8694 of 8694 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-18)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-20)
+[2026-10-20 02:05:32] update OK
+[2026-10-20 02:05:36] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-20 02:05:36] === usgs-percentiles nightly update done ===
+[2026-10-21 02:07:32] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8693 stations...
+Computed percentiles for 8693 of 8693 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-19)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-21)
+[2026-10-21 02:08:10] update OK
+[2026-10-21 02:08:16] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-21 02:08:16] === usgs-percentiles nightly update done ===
+[2026-10-22 02:10:47] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8694 stations...
+Computed percentiles for 8694 of 8694 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-20)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-22)
+[2026-10-22 02:11:25] update OK
+[2026-10-22 02:11:33] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-22 02:11:33] === usgs-percentiles nightly update done ===
+[2026-10-23 02:06:02] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8694 stations...
+Computed percentiles for 8694 of 8694 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-21)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-23)
+[2026-10-23 02:06:29] update OK
+[2026-10-23 02:06:36] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-23 02:06:36] === usgs-percentiles nightly update done ===
+[2026-10-24 02:04:20] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8693 stations...
+Computed percentiles for 8693 of 8693 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-22)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-24)
+[2026-10-24 02:04:57] update OK
+[2026-10-24 02:04:59] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-24 02:04:59] === usgs-percentiles nightly update done ===
+[2026-10-25 02:05:34] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8692 stations...
+Computed percentiles for 8692 of 8692 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-23)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-25)
+[2026-10-25 02:06:10] update OK
+[2026-10-25 02:06:12] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-25 02:06:12] === usgs-percentiles nightly update done ===
+[2026-10-26 02:44:29] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8691 stations...
+Computed percentiles for 8691 of 8691 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-24)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-26)
+[2026-10-26 02:44:57] update OK
+[2026-10-26 02:44:59] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-26 02:44:59] === usgs-percentiles nightly update done ===
+[2026-10-27 02:05:16] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8409 stations...
+Computed percentiles for 8409 of 8409 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-25)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-27)
+[2026-10-27 02:05:43] update OK
+[2026-10-27 02:05:46] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-27 02:05:46] === usgs-percentiles nightly update done ===
+[2026-10-28 02:05:11] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8433 stations...
+Computed percentiles for 8433 of 8433 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-26)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-28)
+[2026-10-28 02:05:38] update OK
+[2026-10-28 02:05:41] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-28 02:05:41] === usgs-percentiles nightly update done ===
+[2026-10-29 03:53:36] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8442 stations...
+Computed percentiles for 8442 of 8442 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-27)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-29)
+[2026-10-29 03:54:40] update OK
+[2026-10-29 03:54:43] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-29 03:54:43] === usgs-percentiles nightly update done ===
+[2026-10-30 02:04:32] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8453 stations...
+Computed percentiles for 8453 of 8453 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-28)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-30)
+[2026-10-30 02:05:09] update OK
+[2026-10-30 02:05:11] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-30 02:05:11] === usgs-percentiles nightly update done ===
+[2026-10-31 02:05:04] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8456 stations...
+Computed percentiles for 8456 of 8456 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-29)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-10-31)
+[2026-10-31 02:05:41] update OK
+[2026-10-31 02:05:45] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-10-31 02:05:45] === usgs-percentiles nightly update done ===
+[2026-11-01 03:33:20] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8457 stations...
+Computed percentiles for 8457 of 8457 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-30)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-01)
+[2026-11-01 03:34:39] update OK
+[2026-11-01 03:34:41] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-01 03:34:41] === usgs-percentiles nightly update done ===
+[2026-11-02 02:05:26] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8464 stations...
+Computed percentiles for 8464 of 8464 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-10-31)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-02)
+[2026-11-02 02:05:52] update OK
+[2026-11-02 02:05:54] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-02 02:05:54] === usgs-percentiles nightly update done ===
+[2026-11-03 02:04:56] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8470 stations...
+Computed percentiles for 8470 of 8470 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-01)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-03)
+[2026-11-03 02:05:23] update OK
+[2026-11-03 02:05:26] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-03 02:05:26] === usgs-percentiles nightly update done ===
+[2026-11-04 02:05:44] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8479 stations...
+Computed percentiles for 8479 of 8479 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-02)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-04)
+[2026-11-04 02:06:11] update OK
+[2026-11-04 02:06:14] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-04 02:06:14] === usgs-percentiles nightly update done ===
+[2026-11-05 04:33:27] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8484 stations...
+Computed percentiles for 8484 of 8484 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-03)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-05)
+[2026-11-05 04:35:39] update OK
+[2026-11-05 04:35:46] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-05 04:35:46] === usgs-percentiles nightly update done ===
+[2026-11-06 02:05:47] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8489 stations...
+Computed percentiles for 8489 of 8489 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-04)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-06)
+[2026-11-06 02:06:24] update OK
+[2026-11-06 02:06:26] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-06 02:06:26] === usgs-percentiles nightly update done ===
+[2026-11-07 02:06:40] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8491 stations...
+Computed percentiles for 8491 of 8491 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-05)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-07)
+[2026-11-07 02:07:11] update OK
+[2026-11-07 02:07:14] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-07 02:07:14] === usgs-percentiles nightly update done ===
+[2026-11-08 02:06:02] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8491 stations...
+Computed percentiles for 8491 of 8491 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-06)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-08)
+[2026-11-08 02:06:28] update OK
+[2026-11-08 02:06:30] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-08 02:06:30] === usgs-percentiles nightly update done ===
+[2026-11-09 02:05:02] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8492 stations...
+Computed percentiles for 8492 of 8492 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-07)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-09)
+[2026-11-09 02:05:29] update OK
+[2026-11-09 02:05:32] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-09 02:05:32] === usgs-percentiles nightly update done ===
+[2026-11-10 02:06:35] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8494 stations...
+Computed percentiles for 8494 of 8494 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-08)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-10)
+[2026-11-10 02:07:03] update OK
+[2026-11-10 02:07:07] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-10 02:07:07] === usgs-percentiles nightly update done ===
+[2026-11-11 02:05:13] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8495 stations...
+Computed percentiles for 8495 of 8495 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-09)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-11)
+[2026-11-11 02:05:40] update OK
+[2026-11-11 02:05:43] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-11 02:05:43] === usgs-percentiles nightly update done ===
+[2026-11-12 02:06:11] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8495 stations...
+Computed percentiles for 8495 of 8495 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-10)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-12)
+[2026-11-12 02:06:38] update OK
+[2026-11-12 02:06:43] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-12 02:06:43] === usgs-percentiles nightly update done ===
+[2026-11-13 02:06:46] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8496 stations...
+Computed percentiles for 8496 of 8496 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-11)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-13)
+[2026-11-13 02:07:13] update OK
+[2026-11-13 02:07:17] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-13 02:07:17] === usgs-percentiles nightly update done ===
+[2026-11-14 02:10:51] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8497 stations...
+Computed percentiles for 8497 of 8497 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-11)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-14)
+[2026-11-14 02:11:29] update OK
+[2026-11-14 02:11:33] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-14 02:11:33] === usgs-percentiles nightly update done ===
+[2026-11-15 02:06:42] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8497 stations...
+Computed percentiles for 8497 of 8497 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-11)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-15)
+[2026-11-15 02:07:09] update OK
+[2026-11-15 02:07:10] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-15 02:07:10] === usgs-percentiles nightly update done ===
+[2026-11-16 02:07:20] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8501 stations...
+Computed percentiles for 8501 of 8501 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-11)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-16)
+[2026-11-16 02:07:48] update OK
+[2026-11-16 02:07:49] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-16 02:07:49] === usgs-percentiles nightly update done ===
+[2026-11-17 02:04:54] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8504 stations...
+Computed percentiles for 8504 of 8504 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-15)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-17)
+[2026-11-17 02:05:21] update OK
+[2026-11-17 02:05:26] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-17 02:05:26] === usgs-percentiles nightly update done ===
+[2026-11-18 02:06:49] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8505 stations...
+Computed percentiles for 8505 of 8505 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-15)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-18)
+[2026-11-18 02:07:27] update OK
+[2026-11-18 02:07:30] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-18 02:07:30] === usgs-percentiles nightly update done ===
+[2026-11-19 02:04:26] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8508 stations...
+Computed percentiles for 8508 of 8508 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-17)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-19)
+[2026-11-19 02:04:53] update OK
+[2026-11-19 02:04:56] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-19 02:04:56] === usgs-percentiles nightly update done ===
+[2026-11-20 02:06:45] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8510 stations...
+Computed percentiles for 8510 of 8510 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-18)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-20)
+[2026-11-20 02:07:11] update OK
+[2026-11-20 02:07:15] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-20 02:07:15] === usgs-percentiles nightly update done ===
+[2026-11-21 02:04:58] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8511 stations...
+Computed percentiles for 8511 of 8511 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-19)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-21)
+[2026-11-21 02:05:25] update OK
+[2026-11-21 02:05:27] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-21 02:05:27] === usgs-percentiles nightly update done ===
+[2026-11-22 02:04:38] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8511 stations...
+Computed percentiles for 8511 of 8511 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-20)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-22)
+[2026-11-22 02:05:14] update OK
+[2026-11-22 02:05:18] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-22 02:05:18] === usgs-percentiles nightly update done ===
+[2026-11-23 02:05:08] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8511 stations...
+Computed percentiles for 8511 of 8511 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-21)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-23)
+[2026-11-23 02:05:45] update OK
+[2026-11-23 02:05:48] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-23 02:05:48] === usgs-percentiles nightly update done ===
+[2026-11-24 02:04:43] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8511 stations...
+Computed percentiles for 8511 of 8511 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-22)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-24)
+[2026-11-24 02:05:19] update OK
+[2026-11-24 02:05:22] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-24 02:05:22] === usgs-percentiles nightly update done ===
+[2026-11-25 02:05:16] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8512 stations...
+Computed percentiles for 8512 of 8512 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-23)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-25)
+[2026-11-25 02:05:52] update OK
+[2026-11-25 02:05:55] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-25 02:05:55] === usgs-percentiles nightly update done ===
+[2026-11-26 02:05:38] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8514 stations...
+Computed percentiles for 8514 of 8514 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-24)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-26)
+[2026-11-26 02:06:14] update OK
+[2026-11-26 02:06:18] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-26 02:06:18] === usgs-percentiles nightly update done ===
+[2026-11-27 02:08:19] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8514 stations...
+Computed percentiles for 8514 of 8514 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-25)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-27)
+[2026-11-27 02:08:56] update OK
+[2026-11-27 02:09:00] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-27 02:09:00] === usgs-percentiles nightly update done ===
+[2026-11-28 02:05:55] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8515 stations...
+Computed percentiles for 8515 of 8515 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-26)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-28)
+[2026-11-28 02:06:21] update OK
+[2026-11-28 02:06:26] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-28 02:06:26] === usgs-percentiles nightly update done ===
+[2026-11-29 02:04:53] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8515 stations...
+Computed percentiles for 8515 of 8515 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-27)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-29)
+[2026-11-29 02:05:21] update OK
+[2026-11-29 02:05:23] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-29 02:05:23] === usgs-percentiles nightly update done ===
+[2026-11-30 02:05:36] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8522 stations...
+Computed percentiles for 8522 of 8522 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-28)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-11-30)
+[2026-11-30 02:06:02] update OK
+[2026-11-30 02:06:05] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-11-30 02:06:05] === usgs-percentiles nightly update done ===
+[2026-12-01 02:05:37] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8524 stations...
+Computed percentiles for 8524 of 8524 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-29)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-01)
+[2026-12-01 02:06:04] update OK
+[2026-12-01 02:06:06] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-01 02:06:06] === usgs-percentiles nightly update done ===
+[2026-12-02 02:05:00] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8527 stations...
+Computed percentiles for 8527 of 8527 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-11-30)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-02)
+[2026-12-02 02:05:26] update OK
+[2026-12-02 02:05:29] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-02 02:05:29] === usgs-percentiles nightly update done ===
+[2026-12-03 02:05:23] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8527 stations...
+Computed percentiles for 8527 of 8527 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-12-01)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-03)
+[2026-12-03 02:05:50] update OK
+[2026-12-03 02:05:52] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-03 02:05:52] === usgs-percentiles nightly update done ===
+[2026-12-04 02:04:46] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8530 stations...
+Computed percentiles for 8530 of 8530 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-12-02)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-04)
+[2026-12-04 02:05:21] update OK
+[2026-12-04 02:05:23] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-04 02:05:23] === usgs-percentiles nightly update done ===
+[2026-12-05 02:04:45] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8537 stations...
+Computed percentiles for 8537 of 8537 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-12-03)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-05)
+[2026-12-05 02:05:16] update OK
+[2026-12-05 02:05:18] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-05 02:05:18] === usgs-percentiles nightly update done ===
+[2026-12-06 02:05:33] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8537 stations...
+Computed percentiles for 8537 of 8537 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-12-04)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-06)
+[2026-12-06 02:05:59] update OK
+[2026-12-06 02:06:01] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-06 02:06:02] === usgs-percentiles nightly update done ===
+[2026-12-07 02:03:00] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8546 stations...
+Computed percentiles for 8546 of 8546 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-12-05)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-07)
+[2026-12-07 02:03:26] update OK
+[2026-12-07 02:03:27] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-07 02:03:27] === usgs-percentiles nightly update done ===
+[2026-12-08 02:05:45] === usgs-percentiles nightly update start ===
+Loading CONUS state boundaries...
+=== UPDATE MODE: Computing daily percentiles ===
+Fetching current conditions...
+Computing percentiles for 8548 stations...
+Computed percentiles for 8548 of 8548 stations.
+Output written to /data/usgs_current_percentiles.geojson (time: 2026-12-06)
+Output written to /data/usgs_current_realtime_percentiles.geojson (time: 2026-12-08)
+[2026-12-08 02:06:21] update OK
+[2026-12-08 02:06:22] pushed usgs_current_percentiles.geojson -> zhoylman@fcfc-mcoapps.cfc.umt.edu:/home/zhoylman/operational-usgs/
+[2026-12-08 02:06:22] === usgs-percentiles nightly update done ===

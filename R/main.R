@@ -7,6 +7,7 @@ suppressPackageStartupMessages({
   library(dataRetrieval)
   library(lubridate)
   library(glue)
+  library(jsonlite)
 })
 
 # Source modules
@@ -39,13 +40,13 @@ if (mode == "init") {
 
   message(glue("Computing percentiles for {nrow(stations)} stations..."))
 
-  # Read the reference time from the ML pipeline
-  time_url <- "https://data.climate.umt.edu/share/current_flow_percentile_time.txt"
+  # Read the reference time from the HHP KGML v2 streamflow ops pipeline
+  # (mounted read-only from huc10-current-percentiles_latest.json; see run.sh)
+  kgml_path <- Sys.getenv("KGML_LATEST_PATH", "/data/kgml_latest.json")
   ref_time <- tryCatch({
-    raw <- trimws(readLines(time_url, n = 1))
-    format(as.Date(raw, format = "%m-%d-%Y"), "%Y-%m-%d")
+    jsonlite::fromJSON(kgml_path)$target_date
   }, error = function(e) {
-    message(glue("Warning: could not read {time_url}, using yesterday's date"))
+    message(glue("Warning: could not read {kgml_path}, using yesterday's date"))
     as.character(Sys.Date() - 1)
   })
 
